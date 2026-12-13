@@ -5,6 +5,7 @@
 The application uses **Python Flask** for backend development, **SQLite** for user account management, and **Microsoft Azure Blob Storage** for cloud-based file storage. It also includes email-based password recovery and automated deployment using GitHub Actions.
 
 ---
+!! SINCE I TOOK A LIMITED AZURE SUBSCRIPTION THE APPLICATION IS NOT ACTIVE AT THIS TIME. HOPE YOU UNDERSTAND.
 
 ## 📌 Table of Contents
 
